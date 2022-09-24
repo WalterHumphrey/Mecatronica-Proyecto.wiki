@@ -1,6 +1,7 @@
 Welcome to the Mecatronica-Proyectos wiki!
 
 ## Integrantes
-**Walter Humphrey**  
-**Rodrigo Rodas**  
-**Juan Fernández**  
+**[Walter Humphrey](https://github.com/WalterHumphrey)**  
+**[Rodrigo Rodas](https://github.com/)**  
+**[Juan Fernández](https://github.com/)**  
+ 
