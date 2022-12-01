@@ -11,11 +11,11 @@ Posterior a tener el sketch de la pieza hecha, se procedió a realizar una extru
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Chassis/ExtrudeChassis.jpg)
 
 
-## 2. Diseñado de las ruedas
+# 2. Diseñado de las ruedas
 Para la creación de las ruedas, se utilizaron las medidas y el diseño de unas ruedas ya creadas por el profesor.
 Al imprimirlas y probarlas, se comprobó que no encajaban bien con el motor, por lo que se tenía que realizar algunos cambios en las medidas hasta que encajaran bien.
 
 
 Para probar, sólo se imprimía el soporte entre la llanta y el motor. Con piezas más pequeñas, el tiempo para imprimirlas era más corto. Cuando se obtuvo unas medidas adecuadas y se comprobó que encajaban bien, se procedió a imprimir las llantas completas con las medidas ajustadas.
 
-## 3. Diseñado del Grip
+# 3. Diseñado del Grip
