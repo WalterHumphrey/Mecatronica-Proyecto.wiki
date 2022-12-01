@@ -7,12 +7,12 @@ Se utilizó la herramienta **sketch** de FreeCAD para realizar la forma de la pi
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Chassis/SketchChassis.jpg)
 
-##2. Uso de la extrusión:
+## 2. Uso de la extrusión:
 Posterior a tener el sketch de la pieza hecha, se procedió a realizar una extrusión de **6mm** de la pieza. Y así, poder tener su representación en el plano 3D y luego poder proceder a la exportación al formato stl, el cual es necesario para las impresoras 3D.
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Chassis/ExtrudeChassis.jpg)
 
-##3. Resultado:
+## 3. Resultado:
 Después de abrir el archivo stl en la plataforma de **BCN3D Stratos**, se calculó que la pieza tomaría un total de **4 horas y 27 minutos** y utilizaría **106 gramos** de material. Lo cual resultaría en la siguiente pieza:
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Chassis/ResultadoChassis.jpeg)
