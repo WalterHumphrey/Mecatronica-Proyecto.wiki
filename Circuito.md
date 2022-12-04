@@ -13,9 +13,10 @@ Descripcion de circuito de fpga con buzzer
 (Foto de fpga.ice)
 
 # Pruebas
-
 Primeras pruebas del circuito!
+
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Circuito/prueba_circuito.gif)
 
 Probando el chasis con un motor!
+
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Circuito/prueba_circuito_montado.gif)
