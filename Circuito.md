@@ -15,3 +15,5 @@ Descripcion de circuito de fpga con buzzer
 # Pruebas
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Circuito/prueba_circuito.gif)
+
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Circuito/prueba_circuito_montado.gif)
