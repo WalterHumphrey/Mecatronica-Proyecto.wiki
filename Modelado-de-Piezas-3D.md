@@ -59,3 +59,5 @@ Posteriormente, se descargó una nueva librería para FreeCad que permitiera ens
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20p1/SketchEnsamble1.jpg)
 
 Lamentablemente, al imprimir esta pieza se observaron varios con los márgenes de error con la impresión 3D, además se observó que la pieza terminó siendo de un tamaño muy pequeño y la parte del agarrador no se encontraba siempre de forma vertical. Por lo cual este modelo no fue viable para nuestra aplicación.
+
+## 3.2 Prototipo 2
