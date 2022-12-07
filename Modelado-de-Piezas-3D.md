@@ -49,7 +49,10 @@ Para este diseño se tuvieron que realizar varios prototipos. Partiendo desde el
 
 ## 3.1 Prototipo 1
 Se realizó primero el sketch del grip, de la forma que se mostró en clase, utilizando un polinomio de cuadro lados con una base fija y a 150° bajo el ejeX para obtener la parte del agarrador siempre de forma vertical:
+
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20p1/Sketch%20Grip.jpg)
 
 Posteriormente, se descargó una nueva librería para FreeCad que permitiera ensamblar todos los eslabones creados para tener una imagen clara del modelo. Esta librería es la de la herramienta A2Plus y se puede descargar de la siguiente manera: **Tools >> Addon manager >> A2plus**. Lo cual generó el siguiente resultado:
-![]()
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20p1/SketchEnsamble1.jpg)
+
+Lamentablemente, al imprimir esta pieza se observaron varios con los márgenes de error con la impresión 3D, además se observó que la pieza terminó siendo de un tamaño muy pequeño y la parte del agarrador no se encontraba siempre de forma vertical. Por lo cual este modelo no fue viable para nuestra aplicación.
