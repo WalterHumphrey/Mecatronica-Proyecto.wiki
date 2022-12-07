@@ -34,6 +34,7 @@ Para el soporte se creo un cilindro de 4.5mm de radio por 10mm de alto y luego s
 ## 2.2 Uso de las herramientas
 Al imprimirlas y probarlas, se comprobó que no encajaban bien con el motor, por lo que se tenía que realizar algunos cambios en las medidas hasta que encajaran bien.
 Para probar, sólo se imprimía el soporte entre la llanta y el motor. Con piezas más pequeñas, el tiempo para imprimirlas era más corto. 
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Ruedas/RuedaCAD.jpg)
 ![](https://github.com/JuanFernandezEva/Mecatronica-2022-2023/blob/main/project-stuff/imagen-soporte.png)
 
 Cuando se obtuvo unas medidas adecuadas y se comprobó que encajaban bien, se procedió a imprimir las llantas completas con las medidas ajustadas.
