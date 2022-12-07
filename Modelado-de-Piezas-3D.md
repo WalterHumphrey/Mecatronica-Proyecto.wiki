@@ -28,6 +28,9 @@ Se dividio en dos partes. Primero fue el sketch de la rueda para luego utilizar 
 Y luego se preocedió a realizar los agujeros de la rueda con otro sketch y utilizar la herramienta de Corte.
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Ruedas/Sketch%20Holes.jpg)
 
+Para el soporte se creo un cilindro de 4.5mm de radio por 10mm de alto y luego se procedió a realizar el sketch del agujero, se extruyó  y se realizó otro corte.
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Ruedas/Sketch%20Soporte.jpg)
+
 ## 2.2 Uso de las herramientas
 Al imprimirlas y probarlas, se comprobó que no encajaban bien con el motor, por lo que se tenía que realizar algunos cambios en las medidas hasta que encajaran bien.
 Para probar, sólo se imprimía el soporte entre la llanta y el motor. Con piezas más pequeñas, el tiempo para imprimirlas era más corto. 
