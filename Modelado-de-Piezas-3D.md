@@ -44,6 +44,9 @@ Cuando se obtuvo unas medidas adecuadas y se comprobó que encajaban bien, se pr
 
 ![](https://github.com/JuanFernandezEva/Mecatronica-2022-2023/blob/main/project-stuff/imagen-llanta.png)
 
+# 2.3 Resultado
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Ruedas/ResultadoRuedas.jpeg)
+
 # 3. Diseñado del Grip
 Para este diseño se tuvieron que realizar varios prototipos. Partiendo desde el primer modelo del grip que se planteó y cómo este se fue desarrollando.
 
