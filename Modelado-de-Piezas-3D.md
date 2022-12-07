@@ -48,8 +48,8 @@ Cuando se obtuvo unas medidas adecuadas y se comprobó que encajaban bien, se pr
 Para este diseño se tuvieron que realizar varios prototipos. Partiendo desde el primer modelo del grip que se planteó y cómo este se fue desarrollando.
 
 ## 3.1 Prototipo 1
-Se realizó primero el sketch del grip, de la forma que se mostró en clase:
-![]()
+Se realizó primero el sketch del grip, de la forma que se mostró en clase, utilizando un polinomio de cuadro lados con una base fija y a 150° bajo el ejeX para obtener la parte del agarrador siempre de forma vertical:
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20p1/Sketch%20Grip.jpg)
 
 Posteriormente, se descargó una nueva librería para FreeCad que permitiera ensamblar todos los eslabones creados para tener una imagen clara del modelo. Esta librería es la de la herramienta A2Plus y se puede descargar de la siguiente manera: **Tools >> Addon manager >> A2plus**. Lo cual generó el siguiente resultado:
 ![]()
