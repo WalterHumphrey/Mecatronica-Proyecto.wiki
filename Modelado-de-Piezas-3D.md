@@ -27,7 +27,6 @@ Se dividio en dos partes. Primero fue el sketch de la rueda para luego utilizar 
 
 Y luego se preocedió a realizar los agujeros de la rueda con otro sketch y utilizar la herramienta de Corte.
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Ruedas/Sketch%20Holes.jpg)
-![](https://github.com/JuanFernandezEva/Mecatronica-2022-2023/blob/main/project-stuff/imagen-llanta.png)
 
 ## 2.2 Uso de las herramientas
 Al imprimirlas y probarlas, se comprobó que no encajaban bien con el motor, por lo que se tenía que realizar algunos cambios en las medidas hasta que encajaran bien.
@@ -35,5 +34,6 @@ Para probar, sólo se imprimía el soporte entre la llanta y el motor. Con pieza
 ![](https://github.com/JuanFernandezEva/Mecatronica-2022-2023/blob/main/project-stuff/imagen-soporte.png)
 
 Cuando se obtuvo unas medidas adecuadas y se comprobó que encajaban bien, se procedió a imprimir las llantas completas con las medidas ajustadas.
+![](https://github.com/JuanFernandezEva/Mecatronica-2022-2023/blob/main/project-stuff/imagen-llanta.png)
 
 # 3. Diseñado del Grip
