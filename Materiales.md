@@ -1,11 +1,13 @@
 Para elaborar este proyecto se tendrán que utilizar los siguientes materiales:
 * Rollo de PLA.
 
+
 * Tira de Velcro adhesivo.
 * Brida.
 * Tornillo avellanado métrica 3mm x 12mm.
 * Tuerca hexagonal 3mm.
 * Placa de unión L con sus respectivos tornillos y tuercas.
+
 
 * Motores DC.
 * Servomotor SG90.
