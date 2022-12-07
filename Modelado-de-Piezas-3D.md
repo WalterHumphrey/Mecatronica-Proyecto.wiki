@@ -45,3 +45,11 @@ Cuando se obtuvo unas medidas adecuadas y se comprobó que encajaban bien, se pr
 ![](https://github.com/JuanFernandezEva/Mecatronica-2022-2023/blob/main/project-stuff/imagen-llanta.png)
 
 # 3. Diseñado del Grip
+Para este diseño se tuvieron que realizar varios prototipos. Partiendo desde el primer modelo del grip que se planteó y cómo este se fue desarrollando.
+
+## 3.1 Prototipo 1
+Se realizó primero el sketch del grip, de la forma que se mostró en clase:
+![]()
+
+Posteriormente, se descargó una nueva librería para FreeCad que permitiera ensamblar todos los eslabones creados para tener una imagen clara del modelo. Esta librería es la de la herramienta A2Plus y se puede descargar de la siguiente manera: ** Tools >> Addon manager >> A2plus**. Lo cual generó el siguiente resultado:
+![]()
