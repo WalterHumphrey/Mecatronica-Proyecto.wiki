@@ -21,14 +21,13 @@ Después de abrir el archivo stl en la plataforma de **BCN3D Stratos**, se calcu
 # 2. Diseñado de las ruedas
 Para la creación de las ruedas, se utilizaron las medidas y el diseño de unas ruedas ya creadas por el profesor.
 
-![](https://github.com/JuanFernandezEva/Mecatronica-2022-2023/blob/main/project-stuff/imagen-llanta.png)
-
 ## 2.1 Diseño del Sketch:
 Se dividio en dos partes. Primero fue el sketch de la rueda para luego utilizar la herramienta de revolución de FreeCAD.
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Ruedas/Sketch%20Rueda.jpg)
 
 Y luego se preocedió a realizar los agujeros de la rueda con otro sketch y utilizar la herramienta de Corte.
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Ruedas/Sketch%20Holes.jpg)
+![](https://github.com/JuanFernandezEva/Mecatronica-2022-2023/blob/main/project-stuff/imagen-llanta.png)
 
 ## 2.2 Uso de las herramientas
 Al imprimirlas y probarlas, se comprobó que no encajaban bien con el motor, por lo que se tenía que realizar algunos cambios en las medidas hasta que encajaran bien.
