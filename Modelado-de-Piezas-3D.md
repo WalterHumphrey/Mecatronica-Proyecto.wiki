@@ -73,5 +73,14 @@ Al igual que con el prototipo anterior, se observaron ciertos errores posteriore
 Por lo que se volvió a realizar un tercer diseño, buscando resolver estos últimos detalles y obtener la pieza deseada. Lo cual se logró y se decidió colocar cada uno de sus eslabones hasta este punto.
 
 ### 3.3.1 Base
+Primero se realizó la base a la que se atornillarían los eslabones y el Servomotor. La cual consistió de un sketch de una trapezio con 4 agujeros, pero con uno más grande que los demás para poder encajar de manera correcta el espacio del motor. También se hizo otro sketch de un cuadrado que se pudiera unir a la base para que en este pudiera encajar el servomotor a forma de presión y así evitar el uso de tornillos para su implementación:
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/BaseF1.jpg)
 
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/BaseF2.jpg)
 
+Posterior a esto, se procedió hacer su extrusión a las medidas seleccionadas y a utilizar la herramienta de Fillet en las cuatro esquinas de del trapezio con un radio de 15mm y luego se unieron ambos sketches. Pero, antes de concluir con la pieza se observó que hacía falta un agujero más que se encontrara a la derecha del circulo grande del trapezio para que el Servomotor pudiera encajar perfectamente en la pieza.
+
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Fillet%20A%C3%B1adido.jpg)
+ 
+Lo cual termino en el diseño de la siguiente pieza:
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/BaseF.jpg)
