@@ -110,7 +110,7 @@ Por último, se realizó un eslabón que cumpliría la función de agarrador de 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Eslabon3.jpg)
 
 ### 3.3.6 Ensamblaje Final
-Ya después de diseñar todas las piezas, se utilizó la herramienta de A2place para unificar todas el ensamble y de esta manera tener una mejor perspectiva visual.
+Ya después de diseñar todas las piezas, se utilizó la herramienta de A2place para unificar todas el ensamble y de esta manera tener una mejor perspectiva visual y se procedió a imprimir las piezas.
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Ensamble3.jpg)
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Resultado%20E3.jpeg)
