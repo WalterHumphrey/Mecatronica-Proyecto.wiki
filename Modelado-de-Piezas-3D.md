@@ -114,3 +114,5 @@ Ya después de diseñar todas las piezas, se utilizó la herramienta de A2place 
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Ensamble3.jpg)
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Resultado%20E3.jpeg)
+
+Concluyendo así con los modelados 3D de la práctica. 
