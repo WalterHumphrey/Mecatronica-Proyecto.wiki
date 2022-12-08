@@ -86,13 +86,19 @@ Lo cual termino en el diseño de la siguiente pieza:
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/BaseF.jpg)
 
-### 3.3.2 Eslabon 1
-Luego se procedió a realizar el sketch eslabon sencillo del grip que solo se ensamblaría a la base a través de tornillos y a la parte del agarrador. Y después de esto se usaría la herramienta de extrusión para obtner la pieza en el plano 3D.
+### 3.3.2 Eslabón 1
+Luego se procedió a realizar el sketch eslabón sencillo del grip que solo se ensamblaría a la base a través de tornillos y a la parte del agarrador. Y después de esto se usaría la herramienta de extrusión para obtner la pieza en el plano 3D.
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Sketch%20Eslabon1.jpg)
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Eslabon1.jpg)
 
-### 3.3.3 Eslabon 2a
+### 3.3.3 Eslabón 2a
 Posterior a ello, se realizó uno de los eslabones que permitiría unir una de las partes del grip con la otra, utilizando el Eslabon 1 y agregándole un engranaje de 18 dientes, para luego utilizar la herramienta de unión. Para poder utilizar los engranajes, debe agregarse la librería **Gear** de la siguiente manera: **Tools >> Addon manager >> Gear**. Pero previo a su resultado final, se realizó un sketch de un agujero de 1.94 mm radio en el centro del engranaje y así poder completar esta pieza.
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Eslabon2.1.jpg)
+
+### 3.3.4 Eslabón 2b
+Al tener el primer eslabón, el siguiente sería muy fácil de modificar. Ya que sólamente habría que rotar 15% el engranaje para que este logre encajar con el otro de forma correcta y cambiar el agujero para que este puede anclarse de manera correcta con una pieza que se coloca junto al servomotor. Por lo que se agregó un sketch más para que luego pudiera utilizarse la herramienta de corte en el eslabon con el engranaje.
+
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Hole%20Eslabon%202.jpg)
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Eslabon2.jpg)
