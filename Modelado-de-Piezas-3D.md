@@ -67,6 +67,11 @@ Después de observar los errores cometidos en el primer prototipo, se optó por 
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20p2/Ensamble2.jpg)
 
- y la parte del agarrador no se encontraba siempre de forma vertical.
+Al igual que con el prototipo anterior, se observaron ciertos errores posteriores a su impresión, loc cuales fueron un error con la colocación del Servomotor, ya que obstruía el paso con los tornillos de los otros ensambles y la parte del agarrador no se encontraba siempre de forma vertical.
 
 ## 3.3 Resultado Final
+Por lo que se volvió a realizar un tercer diseño, buscando resolver estos últimos detalles y obtener la pieza deseada. Lo cual se logró y se decidió colocar cada uno de sus eslabones hasta este punto.
+
+### 3.3.1 Base
+
+
