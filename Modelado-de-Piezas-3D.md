@@ -106,5 +106,5 @@ Al tener el primer eslabón, el siguiente sería muy fácil de modificar. Ya que
 ### 3.3.5 Eslabon 3
 Por último, se realizó un eslabón que cumpliría la función de agarrador de piezas de un grip y que estaría ensamblado a los eslabones 1 y 2(2.1). Por lo que se procedió a realizar primero el sketch de la forma de la pieza y luego se harían dos sketches más para luego poder utilizar la herramienta de corte en ella.
 
-![]()
-![]()
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Sketch%20Eslabon%203.jpg)
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Eslabon3.jpg)
