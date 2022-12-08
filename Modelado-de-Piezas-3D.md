@@ -58,6 +58,15 @@ Se realizó primero el sketch del grip, de la forma que se mostró en clase, uti
 Posteriormente, se descargó una nueva librería para FreeCad que permitiera ensamblar todos los eslabones creados para tener una imagen clara del modelo. Esta librería es la de la herramienta A2Plus y se puede descargar de la siguiente manera: **Tools >> Addon manager >> A2plus**. Lo cual generó el siguiente resultado:
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20p1/SketchEnsamble1.jpg)
 
-Lamentablemente, al imprimir esta pieza se observaron varios con los márgenes de error con la impresión 3D, además se observó que la pieza terminó siendo de un tamaño muy pequeño y la parte del agarrador no se encontraba siempre de forma vertical. Por lo cual este modelo no fue viable para nuestra aplicación.
+Lamentablemente, al imprimir esta pieza se observaron varios con los márgenes de error con la impresión 3D y además se observó que la pieza terminó siendo de un tamaño muy pequeño. Por lo cual este modelo no fue viable para nuestra aplicación.
 
 ## 3.2 Prototipo 2
+Después de observar los errores cometidos en el primer prototipo, se optó por volver a realizar la pieza, con un tamaño adecuado y aumentando el márgen de error para la impresión. Por lo que se procedió a realizar los mismos sketches y ensambles que en el primer prototipo, los cuales quedaron de la siguiente manera:
+
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20p2/Sketch%20Grip2.jpg)
+
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20p2/Ensamble2.jpg)
+
+ y la parte del agarrador no se encontraba siempre de forma vertical.
+
+## 3.3 Resultado Final
