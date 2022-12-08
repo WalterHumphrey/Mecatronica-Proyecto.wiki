@@ -7,10 +7,13 @@ Este módulo es el encargado del movimiento del robot y el gripper. Cuenta con 5
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Circuito/circuito_bb.png)
 
 ## 2. FPGA
-TODO:
-Descripcion de circuito de fpga con buzzer
+La FPGA se encarga de las funciones con el buzzer.
 
-(Foto de fpga.ice)
+![](https://github.com/JuanFernandezEva/Mecatronica-2022-2023/blob/main/project-stuff/imagen_fpga.jpg)
+
+El buzzer se activa siempre con una frecuencia de mil hercios, que controla cómo de agudo o grave el sonido del buzzer es cuando se activa de dos maneras. La primera es pulsando el botón conectado a SW1, la otra manera es al mandar corriente al pin DD5 (el cual está conectado al Arduino), no se puede activar las dos maneras a la vez, la puerta XOR se asegura de que no se encienda el buzzer si se activan ambas.
+
+Cuando se pulsa el botón conectado a SW1, el sonido es continuo, pero cuando se activa mediante el pin DD5, el sonido es intermitente, suena durante 0.5 segundos y para otros 0.5, y se repite esta secuencia mientras pase corriente por DD5. Esto se realiza conectando con una puerta AND la entrada DD5 y el generador de la señal. La frecuencia que queremos es de 2Hz, se sabe que la frecuencia del sistema es 12Mhz. Dividiendo y restando uno tenemos el valor máximo del contador que se utilizará para generar la señal, que es 5999999. Se crea una variable con este valor y se conecta al contador. Se escoge un contador de 23 bits, pues el número de bits necesarios para almacenar el valor máximo es 22 bits. Por último, el contador se conecta a un biestable para que cambie de estado cada vez que pasen 0.5 segundos.
 
 # Pruebas
 ## Primeras pruebas del circuito!
