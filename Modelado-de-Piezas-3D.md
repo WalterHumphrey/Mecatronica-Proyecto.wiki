@@ -87,8 +87,12 @@ Lo cual termino en el diseño de la siguiente pieza:
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/BaseF.jpg)
 
 ### 3.3.2 Eslabon 1
-Luego se procedió a realizar el sketch eslabon sencillo del grip que solo se ensamblaría a la base a través de tornillos y a la parte del agarrador. Y luego se usaría la herramienta de extrusión para obtner la pieza en el plano 3D.
+Luego se procedió a realizar el sketch eslabon sencillo del grip que solo se ensamblaría a la base a través de tornillos y a la parte del agarrador. Y después de esto se usaría la herramienta de extrusión para obtner la pieza en el plano 3D.
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Sketch%20Eslabon1.jpg)
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Eslabon1.jpg)
 
+### 3.3.3 Eslabon 2a
+Posterior a ello, se realizó uno de los eslabones que permitiría unir una de las partes del grip con la otra, utilizando el Eslabon 1 y agregándole un engranaje de 18 dientes, para luego utilizar la herramienta de unión. Para poder utilizar los engranajes, debe agregarse la librería **Gear** de la siguiente manera: **Tools >> Addon manager >> Gear**. Pero previo a su resultado final, se realizó un sketch de un agujero de 1.94 mm radio en el centro del engranaje y así poder completar esta pieza.
+
+![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/Dise%C3%B1os3D/Grip/Grip%20FINAL/Foto%20de%20Piezas/Eslabon2.1.jpg)
