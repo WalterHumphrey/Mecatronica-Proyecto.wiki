@@ -1,9 +1,9 @@
-## Primera Idea:
+## Boceto inicial:
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/media/Fase1.jpeg)
 
-## Segunda Idea:
+## Segundo boceto:
 
 ![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/media/Fase2.jpeg)
 
-## Tercera Idea:
+## Boceto final:
