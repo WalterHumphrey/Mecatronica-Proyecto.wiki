@@ -16,5 +16,9 @@ Es un pequeño robot móvil controlado por un mando con 5 botones que nos permit
 [![](https://github.com/WalterHumphrey/Mecatronica-Proyecto/blob/main/media/Gaaarra-prototipo.jpeg)](https://user-images.githubusercontent.com/99062815/206756501-5bdacf8e-0954-4aef-97c1-3b01ea665f6e.mp4)
 
 ## Mejoras a futuro
-
+* Alternativa joystick
+* Batería en el chasis
+* Módulo bluetooth para control wireless
+* Rediseño del chasis (canales, fijar motores y garra)
+* Segundo servo para garra
 
